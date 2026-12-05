@@ -61,4 +61,11 @@ class KamarController extends Controller
 
         return $this->successResponse(null,'Kamar berhasil dihapus');
     }
+
+    public function getAvailable():JsonResponse
+    {
+        $kamars = $this->kamarService->getAvailable();
+
+        return $this->successResponse($kamars, 'Daftar kamar tersedia berhasil diambil');
+    }
 }
