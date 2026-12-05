@@ -13,3 +13,5 @@ Backend REST API manajemen rumah kos berbasis **PHP 8.5**, **Laravel 13**, dan *
 3. `copy .env.example .env` lalu sesuaikan konfigurasi database `db_kosanku`
 4. `php artisan key:generate` dan `php artisan jwt:secret`
 5. `php artisan migrate`
+
+Dokumentasi lengkap endpoint tersedia pada berkas `API_DOCS.md` dan `ARCHITECTURE.md`.
