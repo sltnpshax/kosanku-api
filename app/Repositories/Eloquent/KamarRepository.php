@@ -44,4 +44,12 @@ class KamarRepository extends BaseRepository implements KamarRepositoryInterface
 
         return $freshkamar;
     }
+
+     public function getAvailable(): Collection
+    {
+        return $this->model->newQuery()
+        ->where('status', 'tersedia')
+        ->latest()
+        ->get();
+    }
 }
