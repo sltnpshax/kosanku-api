@@ -56,4 +56,9 @@ class KamarService
 
         $this->kamarRepository->delete($id);
     }
+
+    public function getAvailable():Collection
+    {
+        return $this->kamarRepository->getAvailable();
+    }
 }
