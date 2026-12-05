@@ -1,0 +1,612 @@
+{
+  "info": {
+    "_collection_link": "https://go.postman.co/collection/59048298-5cda2078-45be-4888-87d0-266666e5d090?source=collection_link",
+    "_exporter_id": "59048298",
+    "_postman_id": "5cda2078-45be-4888-87d0-266666e5d090",
+    "name": "kosanku",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "item": [
+        {
+          "name": "cek data penghuni",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_14l8}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "method": "GET",
+            "url": {
+              "host": [
+                "kosanku",
+                "test"
+              ],
+              "path": [
+                "api",
+                "penghunis"
+              ],
+              "protocol": "http",
+              "raw": "http://kosanku.test/api/penghunis"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "tambah penghuni baru",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"kamar_id\": 2,\r\n    \"nama_lengkap\": \"Dimas Saputra\",\r\n    \"no_hp\": \"085712345678\",\r\n    \"nik\": \"3507011508050002\",\r\n    \"tanggal_masuk\": \"2026-11-20\"\r\n}"
+            },
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "method": "POST",
+            "url": {
+              "host": [
+                "kosanku",
+                "test"
+              ],
+              "path": [
+                "api",
+                "penghunis"
+              ],
+              "protocol": "http",
+              "raw": "http://kosanku.test/api/penghunis"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "ubah data penghuni",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"kamar_id\": 4,\r\n    \"nama_lengkap\": \"Dimas Saputra\",\r\n    \"no_hp\": \"085712345678\",\r\n    \"nik\": \"3507011508050002\",\r\n    \"tanggal_masuk\": \"2026-11-20\"\r\n}"
+            },
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "method": "PUT",
+            "url": {
+              "host": [
+                "kosanku",
+                "test"
+              ],
+              "path": [
+                "api",
+                "penghunis",
+                "2"
+              ],
+              "protocol": "http",
+              "raw": "http://kosanku.test/api/penghunis/2"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "hapus data penghuni",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_14l8}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": ""
+            },
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "method": "DELETE",
+            "url": {
+              "host": [
+                "kosanku",
+                "test"
+              ],
+              "path": [
+                "api",
+                "penghunis",
+                "1"
+              ],
+              "protocol": "http",
+              "raw": "http://kosanku.test/api/penghunis/1"
+            }
+          },
+          "response": []
+        }
+      ],
+      "name": "penghuni"
+    },
+    {
+      "item": [
+        {
+          "name": "cek seluruh kamar",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": ""
+            },
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "method": "GET",
+            "url": {
+              "host": [
+                "kosanku",
+                "test"
+              ],
+              "path": [
+                "api",
+                "kamars"
+              ],
+              "protocol": "http",
+              "raw": "http://kosanku.test/api/kamars"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "cek detail kamar",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": ""
+            },
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "method": "GET",
+            "url": {
+              "host": [
+                "kosanku",
+                "test"
+              ],
+              "path": [
+                "api",
+                "penghunis",
+                "999"
+              ],
+              "protocol": "http",
+              "raw": "http://kosanku.test/api/penghunis/999"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "ubah data kamar",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"nomor_kamar\": \"B02\",\r\n    \"tipe\": \"eksklusif\",\r\n    \"harga_bulanan\": 1600000,\r\n    \"status\": \"tersedia\",\r\n    \"fasilitas\": \"AC, Kamar Mandi Dalam, Water Heater, WiFi\"\r\n}"
+            },
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "method": "PUT",
+            "url": {
+              "host": [
+                "kosanku",
+                "test"
+              ],
+              "path": [
+                "api",
+                "kamars",
+                "4"
+              ],
+              "protocol": "http",
+              "raw": "http://kosanku.test/api/kamars/4"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "ubah data opsi kamar",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"status\": \"tersedia\"\r\n}"
+            },
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "method": "PATCH",
+            "url": {
+              "host": [
+                "kosanku",
+                "test"
+              ],
+              "path": [
+                "api",
+                "kamars",
+                "3",
+                "status"
+              ],
+              "protocol": "http",
+              "raw": "http://kosanku.test/api/kamars/3/status"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "tambah kamar baru",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_14l8}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"nomor_kamar\": \"A03\",\r\n    \"tipe\": \"vip\",\r\n    \"harga_bulanan\": 500000\r\n}"
+            },
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "method": "POST",
+            "url": {
+              "host": [
+                "kosanku",
+                "test"
+              ],
+              "path": [
+                "api",
+                "kamars"
+              ],
+              "protocol": "http",
+              "raw": "http://kosanku.test/api/kamars"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "hapus kamar",
+          "request": {
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "method": "DELETE",
+            "url": {
+              "host": [
+                "kosanku",
+                "test"
+              ],
+              "path": [
+                "api",
+                "kamars"
+              ],
+              "protocol": "http",
+              "raw": "http://kosanku.test/api/kamars"
+            }
+          },
+          "response": []
+        }
+      ],
+      "name": "kamar"
+    },
+    {
+      "item": [
+        {
+          "name": "register",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"name\": \"Admin Kosanku 2\",\r\n    \"email\": \"admin2@kosanku.test\",\r\n    \"password\": \"password1234\",\r\n    \"password_confirmation\": \"password1234\"\r\n}"
+            },
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "method": "POST",
+            "url": {
+              "host": [
+                "kosanku",
+                "test"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "register"
+              ],
+              "protocol": "http",
+              "raw": "http://kosanku.test/api/auth/register"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "login",
+          "request": {
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": "{\r\n    \"email\": \"admin@kosanku.test\",\r\n    \"password\": \"password123\"\r\n}"
+            },
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "method": "POST",
+            "url": {
+              "host": [
+                "kosanku",
+                "test"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "login"
+              ],
+              "protocol": "http",
+              "raw": "http://kosanku.test/api/auth/login"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "logout",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_09by}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": ""
+            },
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "method": "POST",
+            "url": {
+              "host": [
+                "kosanku",
+                "test"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "logout"
+              ],
+              "protocol": "http",
+              "raw": "http://kosanku.test/api/auth/logout"
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "perbarui token",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{vault:json_web_token_14l8}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": ""
+            },
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "method": "POST",
+            "url": {
+              "host": [
+                "kosanku",
+                "test"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "refresh"
+              ],
+              "protocol": "http",
+              "raw": "http://kosanku.test/api/auth/refresh"
+            }
+          },
+          "response": []
+        }
+      ],
+      "name": "Auth"
+    },
+    {
+      "item": [
+        {
+          "name": "cek profil",
+          "request": {
+            "auth": {
+              "bearer": [
+                {
+                  "key": "token",
+                  "type": "string",
+                  "value": "{{json_web_token_1bs9}}"
+                }
+              ],
+              "type": "bearer"
+            },
+            "body": {
+              "mode": "raw",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              },
+              "raw": ""
+            },
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json"
+              }
+            ],
+            "method": "GET",
+            "url": {
+              "host": [
+                "kosanku",
+                "test"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "me"
+              ],
+              "protocol": "http",
+              "raw": "http://kosanku.test/api/auth/me"
+            }
+          },
+          "response": []
+        }
+      ],
+      "name": "control admin"
+    }
+  ],
+  "variable": [
+    {
+      "key": "json_web_token_1bjl",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_09by",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_1bs9",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_14l8",
+      "secret": true
+    }
+  ]
+}
