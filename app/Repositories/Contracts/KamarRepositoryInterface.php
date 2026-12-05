@@ -14,4 +14,6 @@ interface KamarRepositoryInterface extends BaseRepositoryInterface
     public function getFindPenghuni(int $id):Kamar;
 
     public function updateStatus(int $id, string $status):Kamar;
+
+    public function getAvailable():Collection;
 }
