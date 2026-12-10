@@ -18,27 +18,34 @@ trait apiResponse
             'message' => $message,
         ];
 
-        if($data !== null){
+        if ($data !== null) {
             $payload['data'] = $data;
         }
 
-        return response()->json($payload,$statusCode);
+        return response()->json($payload, $statusCode);
+    }
+
+    protected function createdResponse(
+        mixed $data = null,
+        string $message = 'Data berhasil ditambahkan'
+    ): JsonResponse {
+        return $this->successResponse($data, $message, JsonResponse::HTTP_CREATED);
     }
 
     protected function errorResponse(
         string $message = 'Terjadi kesalahan pada permintaan',
         int $statusCode = 400,
         mixed $errors = null
-    ) : JsonResponse {
+    ): JsonResponse {
         $payload = [
             'status' => 'error',
             'message' => $message,
         ];
 
-        if($errors !== null){
+        if ($errors !== null) {
             $payload['errors'] = $errors;
         }
 
-        return response()->json($payload,$statusCode);
+        return response()->json($payload, $statusCode);
     }
 }

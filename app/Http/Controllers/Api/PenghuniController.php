@@ -31,7 +31,7 @@ class PenghuniController extends Controller
 {
     $penghuni = $this->penghuniService->createPenghuni($request->validated());
 
-    return $this->successResponse($penghuni,'Data penghuni berhasil ditambahkan');
+    return $this->createdResponse($penghuni,'Data penghuni berhasil ditambahkan');
 }
 
     public function show(int $penghuni): JsonResponse
