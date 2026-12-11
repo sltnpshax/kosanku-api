@@ -45,6 +45,14 @@ class PenghuniService
         });
     }
 
+    public function UpdatePenghuni(int $id , array $data):Penghuni
+    {
+        /** @var Penghuni $penghuni */
+        $penghuni = $this->penghuniRepository->update($id,$data);
+
+        return $penghuni;
+    }
+
     public function deletePenghuni(int $id): void
     {
         DB::transaction(function() use ($id):void{

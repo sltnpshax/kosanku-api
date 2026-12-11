@@ -43,9 +43,10 @@ class PenghuniController extends Controller
 
     public function update(UpdatePenghuniRequest $request, int $penghuni): JsonResponse
     {
-    $updatePenghuni = $this->penghuniService->$penghuni($request->validated());
 
-    return $this->successResponse($updatePenghuni,'Data penghuni berhasil diperbarui');
+        $updatePenghuni = $this->penghuniService->UpdatePenghuni($penghuni, $request->validated());
+
+        return $this->successResponse($updatePenghuni,'Data penghuni berhasil diperbarui');
     }
 
     public function destroy(int $penghuni): JsonResponse
